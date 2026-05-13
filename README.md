@@ -1,10 +1,18 @@
-**Cenário**
+# Hands-on: Revisão de Schema Relacional
+
+## Cenário
 
 Uma pequena biblioteca criou um banco de dados para controlar livros, autores, usuários e empréstimos.
+
 O sistema funciona, mas o schema ainda precisa ser revisado antes de entrar em produção.
 
-A tarefa dos grupos é analisar o modelo e propor melhorias.
+A tarefa dos grupos é analisar o modelo atual e propor melhorias relacionadas à modelagem relacional, normalização, restrições e índices.
 
+---
+
+## Schema atual
+
+```sql
 CREATE TABLE livros (
     id_livro INT PRIMARY KEY,
     titulo VARCHAR(150) NOT NULL,
